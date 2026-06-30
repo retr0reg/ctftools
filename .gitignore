@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ctftool runtime
+.ctftool_cache/
+*.local
+
+# OS
+.DS_Store
+
+# Extracted CTF artifacts (don't commit challenge spoils)
+extracted/
+*.flag.txt
